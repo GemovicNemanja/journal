@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "preview": false,
+ "site": {
+  "handle": "@NemanjaGemovic",
+  "x_url": "https://x.com/NemanjaGemovic",
+  "tagline": "growing in public",
+  "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
+  "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
+  "started_on": "2026-11-25",
+  "updated_at": "2026-11-25T18:54:11.496727Z",
+  "week_number": 0,
+  "site_url": "https://gemovicnemanja.github.io/journal/"
+ },
+ "stats": {
+  "followers_now": 40,
+  "followers_start": 40,
+  "posts_scored": 1,
+  "hit_80": 0.0,
+  "experiments_total": 0,
+  "experiments_with_effect": 0
+ },
+ "followers": [
+  {
+   "at": "2026-11-25T16:50:17.180126Z",
+   "value": 40.0
+  },
+  {
+   "at": "2026-11-25T18:54:11.496727Z",
+   "value": 40.0
+  }
+ ],
+ "markers": [],
+ "experiments": [],
+ "entries": [
+  {
+   "slug": "week-0",
+   "week_number": 0,
+   "period_start": "2026-11-25",
+   "period_end": "2026-12-01",
+   "published_at": "2026-11-26T17:15:51.399811Z",
+   "draft": false,
+   "title": "Week 0: I'm growing my X account in public, and forecasting every post first",
+   "summary": "I have 40 followers on X and I've barely ever posted. Writing posts never came naturally to me, but measuring things does, so that's my way in: every post gets a prediction before it goes out and a score two days later. I'll write it all up here week by week, including the weeks where nothing works. This first note is just the plan.",
+   "body_markdown": "I have 40 followers on X and I've barely ever posted. Writing posts never came naturally to me, but measuring things does, so that's my way in: every post gets a prediction before it goes out and a score two days later. I'll write it all up here week by week, including the weeks where nothing works. This first note is just the plan.\n\n## The rule: forecast first, then post\n\nBefore each post goes out, the system freezes a forecast of how it should do: a range for its impressions 48 hours after posting, with the inputs hashed so I can't quietly change it later. Two days later the post is scored against that range: above, as expected, or below. Over time that tells me two things: which posts beat my own expectations, and whether my expectations are honest. If they are, about 8 in 10 posts should land inside their 80% range.\n\n## Small, randomized experiments\n\nInstead of guessing what works, I'll test one or two changes at a time: an outcome-first hook against my usual opening, an image against text only, a link in the post against a link in the first reply. A coin flip, balanced within each day, decides which posts get the change, and each post is compared with its own frozen forecast. That cancels out most of the noise from topic and timing. The plan for each experiment is written down before the first post, and I'll publish the ones that find nothing too.\n\n## What I'll publish here\n\n- A weekly note: follower change against what I expected, impressions, how many posts landed inside their range, and what I learned.\n- Every experiment: the question, the setup, the result, and what I changed because of it.\n- How the numbers are made, and how far to trust them (see Method).\n\n## Where it starts\n\nRight now the forecasts come from generic starting assumptions, not from my own posts, so they will be rough. Once 40 of my posts have matured, a model fitted on my own account is tested against a simple baseline and takes over only if it passes every check. The first goal is simple: post daily, mostly originals, and get there.\n\nI have no idea where this ends up. Maybe a hundred followers, maybe a lot more, maybe the main lesson is that my predictions do no better than a coin flip. Any of those is fine with me, as long as the numbers are here for anyone to check.\n",
+   "stats": {
+    "followers_delta": 0,
+    "followers_expected": null,
+    "impressions": 1.0,
+    "impressions_change": null,
+    "posts_scored": 0,
+    "posts_in_80": 0,
+    "hit_80": null
+   },
+   "posts": [],
+   "posts_total": 0,
+   "experiment_keys": []
+  }
+ ],
+ "method": {
+  "headline": "How I make the numbers on this site, and how far to trust them",
+  "intro": "I write down a forecast for each post before it goes out, and I never edit it. That one rule is what makes the hit rate, the post status and every experiment here checkable.",
+  "sections": [
+   {
+    "number": 1,
+    "title": "What I measure",
+    "body": "X shows a new post to people outside my followers mostly in its first two days, so my main outcome is impressions 48 hours after posting. I collect once a day, so each post's 48-hour number is read off its captures with a fitted maturity curve.",
+    "facts": [
+     {
+      "label": "Main outcome",
+      "value": "Impressions 48 hours after posting"
+     },
+     {
+      "label": "Captures",
+      "value": "Once a day, every post under 30 days old"
+     },
+     {
+      "label": "Source",
+      "value": "My own X analytics, official API"
+     },
+     {
+      "label": "Followers",
+      "value": "Daily count, plus new followers and unfollows"
+     }
+    ],
+    "coverage": []
+   },
+   {
+    "number": 2,
+    "title": "How forecasts work",
+    "body": "My account started with no history, so the first forecasts come from published starting assumptions. Once enough of my own posts have matured, a model fitted on them is backtested against a simple baseline, and it replaces the old one only if it passes every check on posts it never saw.",
+    "facts": [
+     {
+      "label": "Model",
+      "value": "Negative binomial count model with in- and out-of-network reach"
+     },
+     {
+      "label": "Inputs",
+      "value": "Post type, link, followers at posting, time"
+     },
+     {
+      "label": "Output",
+      "value": "A range: 10th, 50th and 90th percentile"
+     },
+     {
+      "label": "Frozen",
+      "value": "Before posting, with a hash of every input"
+     },
+     {
+      "label": "Stage",
+      "value": "Starting assumptions only"
+     }
+    ],
+    "coverage": []
+   },
+   {
+    "number": 3,
+    "title": "Are the forecasts honest?",
+    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 0 matured posts.",
+    "facts": [
+     {
+      "label": "Calibration test",
+      "value": "From 10 matured posts"
+     },
+     {
+      "label": "Beats a simple baseline",
+      "value": "Checked at the first model review (40 matured posts)"
+     },
+     {
+      "label": "Drift alarm",
+      "value": "Off until 20 matured posts"
+     }
+    ],
+    "coverage": [
+     {
+      "label": "Inside the 50% range (target 50%)",
+      "target": 0.5,
+      "value": null
+     },
+     {
+      "label": "Inside the 80% range (target 80%)",
+      "target": 0.8,
+      "value": null
+     },
+     {
+      "label": "Inside the 95% range (target 95%)",
+      "target": 0.95,
+      "value": null
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "How experiments work",
+    "body": "I fix the plan before the first post. A coin flip, balanced within each day, decides which posts get the change. Each post is compared with its own frozen forecast, which removes most of the noise from topic and timing. At three posts a day, four weeks can find a 2x effect but not a 1.25x one, so I don't pretend otherwise.",
+    "facts": [
+     {
+      "label": "Per-post changes",
+      "value": "Randomized per post, blocked by day"
+     },
+     {
+      "label": "Timing and cadence",
+      "value": "Switchback in 4-day blocks"
+     },
+     {
+      "label": "Confirmed means",
+      "value": "Passes a running error budget across all experiments"
+     },
+     {
+      "label": "Power at 4 weeks, 3 a day",
+      "value": "2x: 92% \u00b7 1.5x: 50% \u00b7 1.25x: 21%"
+     }
+    ],
+    "coverage": []
+   },
+   {
+    "number": 5,
+    "title": "What I can't see",
+    "body": "X published its ranking code (xai-org/x-algorithm), and I track every parameter change as a possible break in my data. I still can't see who was shown a post or what X's model predicted for them. My forecasts describe my account against its own past, not X's internal score.",
+    "facts": [
+     {
+      "label": "Ranker changes tracked",
+      "value": "Daily check of the public parameters"
+     },
+     {
+      "label": "Not observable",
+      "value": "Retrieval, per-viewer scores, live config"
+     },
+     {
+      "label": "Never done",
+      "value": "Bought, pooled or automated engagement"
+     }
+    ],
+    "coverage": []
+   }
+  ],
+  "model_stage": "prior_only",
+  "n_scored": 0
+ }
+}
