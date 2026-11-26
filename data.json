@@ -8,12 +8,12 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-11-25T18:54:11.496727Z",
+  "updated_at": "2026-11-26T17:48:17.486440Z",
   "week_number": 0,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
  "stats": {
-  "followers_now": 39,
+  "followers_now": 40,
   "followers_start": 40,
   "posts_scored": 1,
   "hit_80": 0.0,
@@ -32,6 +32,10 @@
   {
    "at": "2026-11-26T17:48:17.486440Z",
    "value": 39.0
+  },
+  {
+   "at": "2026-11-26T17:53:55.891970Z",
+   "value": 40.0
   }
  ],
  "markers": [],
@@ -48,9 +52,9 @@
    "summary": "I have 40 followers on X and I've barely ever posted. Writing posts never came naturally to me, but measuring things does, so that's my way in: every post gets a prediction before it goes out and a score two days later. I'll write it all up here week by week, including the weeks where nothing works. This first note is just the plan.",
    "body_markdown": "I have 40 followers on X and I've barely ever posted. Writing posts never came naturally to me, but measuring things does, so that's my way in: every post gets a prediction before it goes out and a score two days later. I'll write it all up here week by week, including the weeks where nothing works. This first note is just the plan.\n\n## The rule: forecast first, then post\n\nBefore each post goes out, the system freezes a forecast of how it should do: a range for its impressions 48 hours after posting, with the inputs hashed so I can't quietly change it later. Two days later the post is scored against that range: above, as expected, or below. Over time that tells me two things: which posts beat my own expectations, and whether my expectations are honest. If they are, about 8 in 10 posts should land inside their 80% range.\n\n## Small, randomized experiments\n\nInstead of guessing what works, I'll test one or two changes at a time: an outcome-first hook against my usual opening, an image against text only, a link in the post against a link in the first reply. A coin flip, balanced within each day, decides which posts get the change, and each post is compared with its own frozen forecast. That cancels out most of the noise from topic and timing. The plan for each experiment is written down before the first post, and I'll publish the ones that find nothing too.\n\n## What I'll publish here\n\n- A weekly note: follower change against what I expected, impressions, how many posts landed inside their range, and what I learned.\n- Every experiment: the question, the setup, the result, and what I changed because of it.\n- How the numbers are made, and how far to trust them (see Method).\n\n## Where it starts\n\nRight now the forecasts come from generic starting assumptions, not from my own posts, so they will be rough. Once 40 of my posts have matured, a model fitted on my own account is tested against a simple baseline and takes over only if it passes every check. The first goal is simple: post daily, mostly originals, and get there.\n\nI have no idea where this ends up. Maybe a hundred followers, maybe a lot more, maybe the main lesson is that my predictions do no better than a coin flip. Any of those is fine with me, as long as the numbers are here for anyone to check.\n",
    "stats": {
-    "followers_delta": -1,
+    "followers_delta": 0,
     "followers_expected": null,
-    "impressions": 44.0,
+    "impressions": 96.0,
     "impressions_change": null,
     "posts_scored": 0,
     "posts_in_80": 0,
@@ -64,25 +68,11 @@
      "format": "Text",
      "topic": "other",
      "i2h": null,
-     "i48": 52.0,
-     "likes_per_1k": 200.0,
+     "i48": 136.0,
+     "likes_per_1k": 135.1,
      "q10": 11.0,
      "q50": 86.0,
      "q90": 675.0,
-     "outcome": "provisional"
-    },
-    {
-     "text": "I\u2019ll post as regularly as I can and share findings here from time to time. Everything, in\u2026",
-     "url": "https://x.com/NemanjaGemovic/status/2126008561952252218",
-     "posted_at": "2026-11-26T17:41:55Z",
-     "format": "Thread",
-     "topic": "other",
-     "i2h": null,
-     "i48": 30.0,
-     "likes_per_1k": 100.0,
-     "q10": 0.0,
-     "q50": 2.0,
-     "q90": 22.0,
      "outcome": "provisional"
     },
     {
@@ -92,11 +82,25 @@
      "format": "Thread",
      "topic": "other",
      "i2h": null,
-     "i48": 30.0,
-     "likes_per_1k": 100.0,
+     "i48": 45.0,
+     "likes_per_1k": 176.5,
      "q10": 0.0,
      "q50": 2.0,
      "q90": 21.0,
+     "outcome": "provisional"
+    },
+    {
+     "text": "I\u2019ll post as regularly as I can and share findings here from time to time. Everything, in\u2026",
+     "url": "https://x.com/NemanjaGemovic/status/2126008561952252218",
+     "posted_at": "2026-11-26T17:41:55Z",
+     "format": "Thread",
+     "topic": "other",
+     "i2h": null,
+     "i48": 44.0,
+     "likes_per_1k": 176.5,
+     "q10": 0.0,
+     "q50": 2.0,
+     "q90": 22.0,
      "outcome": "provisional"
     },
     {
@@ -106,8 +110,8 @@
      "format": "Thread",
      "topic": "other",
      "i2h": null,
-     "i48": 16.0,
-     "likes_per_1k": 200.0,
+     "i48": 42.0,
+     "likes_per_1k": 187.5,
      "q10": 0.0,
      "q50": 2.0,
      "q90": 21.0,
