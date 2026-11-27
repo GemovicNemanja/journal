@@ -8,7 +8,7 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-11-27T08:00:09.857139Z",
+  "updated_at": "2026-11-27T15:53:46.509399Z",
   "week_number": 0,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
@@ -44,6 +44,10 @@
   {
    "at": "2026-11-27T15:53:46.509399Z",
    "value": 51.0
+  },
+  {
+   "at": "2026-11-27T18:20:30.826331Z",
+   "value": 51.0
   }
  ],
  "markers": [],
@@ -62,7 +66,7 @@
    "stats": {
     "followers_delta": 11,
     "followers_expected": null,
-    "impressions": 641.0,
+    "impressions": 666.0,
     "impressions_change": null,
     "posts_scored": 0,
     "posts_in_80": 0,
@@ -76,8 +80,8 @@
      "format": "Text",
      "topic": "other",
      "i2h": null,
-     "i48": 519.0,
-     "likes_per_1k": 37.0,
+     "i48": 539.0,
+     "likes_per_1k": 37.2,
      "q10": 11.0,
      "q50": 86.0,
      "q90": 675.0,
@@ -90,8 +94,8 @@
      "format": "Thread",
      "topic": "other",
      "i2h": null,
-     "i48": 67.0,
-     "likes_per_1k": 63.5,
+     "i48": 68.0,
+     "likes_per_1k": 62.5,
      "q10": 0.0,
      "q50": 2.0,
      "q90": 21.0,
@@ -118,7 +122,7 @@
      "format": "Thread",
      "topic": "other",
      "i2h": null,
-     "i48": 40.0,
+     "i48": 39.0,
      "likes_per_1k": 135.1,
      "q10": 0.0,
      "q50": 2.0,
