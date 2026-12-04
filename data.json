@@ -8,15 +8,15 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-12-02T08:00:12.033209Z",
+  "updated_at": "2026-12-03T08:00:12.010308Z",
   "week_number": 1,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
  "stats": {
   "followers_now": 46,
   "followers_start": 40,
-  "posts_scored": 5,
-  "hit_80": 0.2,
+  "posts_scored": 6,
+  "hit_80": 0.3333333333333333,
   "experiments_total": 0,
   "experiments_with_effect": 0
  },
@@ -72,6 +72,10 @@
   {
    "at": "2026-12-03T08:00:12.010308Z",
    "value": 46.0
+  },
+  {
+   "at": "2026-12-04T08:00:11.143549Z",
+   "value": 46.0
   }
  ],
  "markers": [],
@@ -92,9 +96,9 @@
     "followers_expected": null,
     "impressions": 716.0,
     "impressions_change": null,
-    "posts_scored": 4,
-    "posts_in_80": 1,
-    "hit_80": 0.25
+    "posts_scored": 5,
+    "posts_in_80": 2,
+    "hit_80": 0.4
    },
    "posts": [
     {
@@ -105,7 +109,7 @@
      "topic": "other",
      "i2h": null,
      "i48": 515.0,
-     "likes_per_1k": 34.2,
+     "likes_per_1k": 34.1,
      "q10": 11.0,
      "q50": 86.0,
      "q90": 675.0,
@@ -118,12 +122,12 @@
      "format": "Image",
      "topic": "ai",
      "i2h": null,
-     "i48": 226.0,
-     "likes_per_1k": 22.5,
+     "i48": 224.0,
+     "likes_per_1k": 22.1,
      "q10": 11.0,
      "q50": 97.0,
      "q90": 629.0,
-     "outcome": "provisional"
+     "outcome": "as_expected"
     },
     {
      "text": "The goal is to beat the model\u2019s predictions as often as I can, and maybe even have a post\u2026",
@@ -231,7 +235,7 @@
    {
     "number": 3,
     "title": "Are the forecasts honest?",
-    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 1 matured posts.",
+    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 2 matured posts.",
     "facts": [
      {
       "label": "Calibration test",
@@ -250,7 +254,7 @@
      {
       "label": "Inside the 50% range (target 50%)",
       "target": 0.5,
-      "value": 0.0
+      "value": 0.5
      },
      {
       "label": "Inside the 80% range (target 80%)",
@@ -310,6 +314,6 @@
    }
   ],
   "model_stage": "prior_only",
-  "n_scored": 1
+  "n_scored": 2
  }
 }
