@@ -8,15 +8,15 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-12-03T08:00:12.010308Z",
+  "updated_at": "2026-12-04T08:00:11.143549Z",
   "week_number": 1,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
  "stats": {
   "followers_now": 46,
   "followers_start": 40,
-  "posts_scored": 6,
-  "hit_80": 0.3333333333333333,
+  "posts_scored": 7,
+  "hit_80": 0.42857142857142855,
   "experiments_total": 0,
   "experiments_with_effect": 0
  },
@@ -76,6 +76,10 @@
   {
    "at": "2026-12-04T08:00:11.143549Z",
    "value": 46.0
+  },
+  {
+   "at": "2026-12-05T08:00:11.045732Z",
+   "value": 46.0
   }
  ],
  "markers": [],
@@ -123,7 +127,7 @@
      "topic": "ai",
      "i2h": null,
      "i48": 224.0,
-     "likes_per_1k": 22.1,
+     "likes_per_1k": 22.0,
      "q10": 11.0,
      "q50": 97.0,
      "q90": 629.0,
@@ -235,7 +239,7 @@
    {
     "number": 3,
     "title": "Are the forecasts honest?",
-    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 2 matured posts.",
+    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 3 matured posts.",
     "facts": [
      {
       "label": "Calibration test",
@@ -254,7 +258,7 @@
      {
       "label": "Inside the 50% range (target 50%)",
       "target": 0.5,
-      "value": 0.5
+      "value": 0.6666666666666666
      },
      {
       "label": "Inside the 80% range (target 80%)",
@@ -314,6 +318,6 @@
    }
   ],
   "model_stage": "prior_only",
-  "n_scored": 2
+  "n_scored": 3
  }
 }
