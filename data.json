@@ -8,7 +8,7 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-12-10T08:00:10.819892Z",
+  "updated_at": "2026-12-11T08:00:10.502351Z",
   "week_number": 2,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
@@ -103,6 +103,10 @@
   },
   {
    "at": "2026-12-11T08:00:10.502351Z",
+   "value": 45.0
+  },
+  {
+   "at": "2026-12-12T08:00:10.900617Z",
    "value": 45.0
   }
  ],
