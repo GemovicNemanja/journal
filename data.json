@@ -8,12 +8,12 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-12-17T17:12:05.822099Z",
+  "updated_at": "2026-12-18T08:00:12.403465Z",
   "week_number": 3,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
  "stats": {
-  "followers_now": 51,
+  "followers_now": 53,
   "followers_start": 40,
   "posts_scored": 8,
   "hit_80": 0.375,
@@ -136,6 +136,10 @@
   {
    "at": "2026-12-18T08:00:12.403465Z",
    "value": 51.0
+  },
+  {
+   "at": "2026-12-19T08:00:12.602384Z",
+   "value": 53.0
   }
  ],
  "markers": [],
@@ -169,7 +173,7 @@
      "topic": "other",
      "i2h": null,
      "i48": 515.0,
-     "likes_per_1k": 32.7,
+     "likes_per_1k": 32.6,
      "q10": 11.0,
      "q50": 86.0,
      "q90": 675.0,
@@ -183,7 +187,7 @@
      "topic": "ai",
      "i2h": null,
      "i48": 224.0,
-     "likes_per_1k": 26.5,
+     "likes_per_1k": 26.2,
      "q10": 11.0,
      "q50": 97.0,
      "q90": 629.0,
