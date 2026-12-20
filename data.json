@@ -8,15 +8,15 @@
   "headline": "I'm growing my X account from zero, and I write down a forecast before every post",
   "intro": "Before each post goes out, I freeze a forecast of how it should do. Two days later I score it. I run small randomized experiments on what to change, and I write up what held and what didn't, including the experiments that went nowhere.",
   "started_on": "2026-11-25",
-  "updated_at": "2026-12-19T08:00:12.602384Z",
+  "updated_at": "2026-12-19T16:20:50.203806Z",
   "week_number": 3,
   "site_url": "https://gemovicnemanja.github.io/journal/"
  },
  "stats": {
-  "followers_now": 52,
+  "followers_now": 54,
   "followers_start": 40,
-  "posts_scored": 8,
-  "hit_80": 0.375,
+  "posts_scored": 17,
+  "hit_80": 0.29411764705882354,
   "experiments_total": 0,
   "experiments_with_effect": 0
  },
@@ -144,6 +144,10 @@
   {
    "at": "2026-12-19T16:20:50.203806Z",
    "value": 52.0
+  },
+  {
+   "at": "2026-12-20T10:28:10.801173Z",
+   "value": 54.0
   }
  ],
  "markers": [],
@@ -191,7 +195,7 @@
      "topic": "ai",
      "i2h": null,
      "i48": 224.0,
-     "likes_per_1k": 26.2,
+     "likes_per_1k": 25.6,
      "q10": 11.0,
      "q50": 97.0,
      "q90": 629.0,
@@ -205,7 +209,7 @@
      "topic": "other",
      "i2h": null,
      "i48": 64.0,
-     "likes_per_1k": 40.8,
+     "likes_per_1k": 39.6,
      "q10": 0.0,
      "q50": 2.0,
      "q90": 21.0,
@@ -233,7 +237,7 @@
      "topic": "other",
      "i2h": null,
      "i48": 37.0,
-     "likes_per_1k": 102.0,
+     "likes_per_1k": 100.0,
      "q10": 0.0,
      "q50": 2.0,
      "q90": 22.0,
@@ -303,7 +307,7 @@
    {
     "number": 3,
     "title": "Are the forecasts honest?",
-    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 3 matured posts.",
+    "body": "If the ranges are right, 80% of my posts should land inside their 80% range, not 95% (too cautious) or 60% (overconfident). These are my last 4 matured posts.",
     "facts": [
      {
       "label": "Calibration test",
@@ -322,7 +326,7 @@
      {
       "label": "Inside the 50% range (target 50%)",
       "target": 0.5,
-      "value": 0.6666666666666666
+      "value": 0.5
      },
      {
       "label": "Inside the 80% range (target 80%)",
@@ -382,6 +386,6 @@
    }
   ],
   "model_stage": "prior_only",
-  "n_scored": 3
+  "n_scored": 4
  }
 }
